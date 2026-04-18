@@ -1,0 +1,36 @@
+{
+	"name": "nexus-grid",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-auto": "^7.0.1",
+		"@sveltejs/adapter-vercel": "^6.3.3",
+		"@sveltejs/kit": "^2.57.0",
+		"@sveltejs/vite-plugin-svelte": "^7.0.0",
+		"@types/d3": "^7.4.3",
+		"@types/uuid": "^10.0.0",
+		"svelte": "^5.55.2",
+		"svelte-check": "^4.4.6",
+		"typescript": "^6.0.2",
+		"vite": "^8.0.7"
+	},
+	"dependencies": {
+		"@trpc/client": "^11.16.0",
+		"@trpc/server": "^11.16.0",
+		"@xstate/svelte": "^5.0.0",
+		"d3": "^7.9.0",
+		"superjson": "^2.2.6",
+		"uuid": "^13.0.0",
+		"xstate": "^5.30.0",
+		"zod": "^4.3.6"
+	}
+}
